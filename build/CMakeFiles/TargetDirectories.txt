@@ -1,0 +1,4 @@
+/home/ayush/Documents/c++/ClassicEngine/build/CMakeFiles/ClassicEngine.dir
+/home/ayush/Documents/c++/ClassicEngine/build/CMakeFiles/GLAD.dir
+/home/ayush/Documents/c++/ClassicEngine/build/CMakeFiles/edit_cache.dir
+/home/ayush/Documents/c++/ClassicEngine/build/CMakeFiles/rebuild_cache.dir
